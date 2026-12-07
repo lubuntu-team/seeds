@@ -54,7 +54,7 @@ Task-Metapackage: lubuntu-desktop-minimal
  * lxqt-powermanagement
  * lxqt-sudo
  * lxqt-notificationd               # Due to libnotify depends we need to explicitly seed this or GNOME gets installed
- * lxqt-policykit                   # Due to network-manager-gnome depends we need to explicitly seed this or GNOME gets installed
+ * lxqt-policykit
  * (pavucontrol-qt)
  * xdg-desktop-portal-lxqt
  * qtxdg-tools
@@ -96,7 +96,7 @@ Task-Metapackage: lubuntu-desktop-minimal
 
  * network-manager
  * nm-tray                          # Simple, lightweight Qt 5 NM frontend
- * (network-manager-gnome)          # To use nm-connection-editor, since there is no Qt one.
+ * (network-manager-applet)         # To use nm-connection-editor, since there is no Qt one.
  * (network-manager-openvpn)
 
  * (blueman)                        # GTK-based Bluetooth manager. TODO, replace with a Qt version
