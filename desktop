@@ -23,7 +23,9 @@ Task-Metapackage: lubuntu-desktop
  * snap:firefox
  * snap:gtk-common-themes # needed for firefox
  * snap:firmware-updater=1/stable/ubuntu-27.04 [amd64] # Graphical firmware updater tool, see fwupd for CLI tools
+ * snap:gnome-46-2404 # needed for firmware-updater, thunderbird, firefox
  * snap:gnome-core26 # needed for firmware-updater, firefox
+ * snap:mesa-2404 # needed for firefox
  * snap:mesa-2604 # needed for firefox
 
 == Multimedia ==
